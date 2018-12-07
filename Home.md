@@ -58,8 +58,8 @@ This is a unity game to clean the room.
 - **issue created**
     - **modify github page** by. `김현주`, `류성희`
     - **modify room furniture** 의견 제시 by. `김현주`
-        가구 asset 바꾸기
-        내부 광원 추가 의견 제시됨 by. `유태우`
+        - 가구 asset 바꾸기
+        - 내부 광원 추가 의견 제시됨 by. `유태우`
     - **change texture of wall & floor** 의견 제시 by. `김현주`
     - **wiki update and create readme needed** 의견 제시 by. `장윤서`
 - **commits**
