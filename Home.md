@@ -64,6 +64,7 @@ This is a unity game to clean the room.
     - **wiki update and create readme needed** 의견 제시 by. 장윤서
 - **commits**
     - copy the project files by. 김현주
+
 **<특이사항>**<br>
 repository 이동으로 인해 issue가 지워져서 다시 작성하여 기록상으로는 Nov 28 이후에 작성한 것으로 나타납니다만 그 이전에 올린 issue를 다시 옮겨놓은 것입니다.
 
