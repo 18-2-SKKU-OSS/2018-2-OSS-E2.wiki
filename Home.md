@@ -19,8 +19,8 @@
 
 This is a unity game to clean the room.  
 <div>
-<img src="https://user-images.githubusercontent.com/43779571/49585335-671ffa80-f9a1-11e8-9d55-1deea12b5b5b.jpg" width="400" height="300" border="5" align="left">
-<img src="https://user-images.githubusercontent.com/43779571/49585495-d4cc2680-f9a1-11e8-8c62-fbf8c898e40e.jpg" width="400" height="300" border="5" align="center">  
+<img src="https://user-images.githubusercontent.com/43779571/49585335-671ffa80-f9a1-11e8-9d55-1deea12b5b5b.jpg" width="300" height="300" border="5" align="left">
+<img src="https://user-images.githubusercontent.com/43779571/49585495-d4cc2680-f9a1-11e8-8c62-fbf8c898e40e.jpg" width="300" height="300" border="5" align="center">  
 </div>  
 
 #### For more information
