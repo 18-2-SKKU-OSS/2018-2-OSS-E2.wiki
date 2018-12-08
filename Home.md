@@ -101,6 +101,10 @@ repository 이동으로 인해 issue가 지워져서 다시 작성하여 기록�
     - **add abstract class 'MissionManager'** by. `류성희`
         - 어떤 기능??
     - ...
+
+**<특이사항>**<br>
+본 프로젝트인 URGS에다가 실수로 commit한 기록을 남겼습니다. 다시 새로이 repository에 반영하였습니다.
+
 ## 정리하자면
 ### 완료된 부분
 1.
