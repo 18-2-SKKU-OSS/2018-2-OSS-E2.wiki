@@ -29,10 +29,10 @@ This is a unity game to clean the room.
 &nbsp;&nbsp;&nbsp;[Github Page](https://18-2-skku-oss.github.io/2018-2-OSS-E2/)
 
 # Group Activity
-## 개인별 역할
+## 초기에 계획한 개인별 역할
 
 &nbsp;**김현주**
-게임 내 UI/UX 수정, 기술 추가, GitHub Page 개선, Stage의 Asset등을 현실감있게 수정
+- 게임 내 UI/UX 수정, 기술 추가, GitHub Page 개선, Stage의 Asset등을 현실감있게 수정
 
 &nbsp;**유태우**
 - 코드 리팩토링 밑 버그 수정, Stage의 Asset등을 현실감있게 수정
@@ -45,6 +45,8 @@ This is a unity game to clean the room.
 
 &nbsp;**장윤서**
 - 게임 메뉴얼 작성 및 CBT(클로즈베타테스트) 활동을 통해 버그 발견 및 게임 내 개선사항 제시. GitHub Wiki 내용 보완
+
+[프로젝트 개인별 최종 수행 역할](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E2/wiki/Role)
 
 ## MileStone
 1. understanding the Project
