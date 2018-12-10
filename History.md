@@ -55,6 +55,9 @@ repository 이동으로 인해 issue가 지워져서 다시 작성하여 기록�
     - **add abstract class 'MissionManager'** by. `류성희`
         - 어떤 기능??
     - ...
+    - **Wiki 보완 및 수정** by.`장윤서`
+        - History page를 새로 만들어서 프로젝트 진행과정에 대한 자세한 내용을 옮겨적고 Wiki Home에 링크를 걸어둠
+        - Wiki Home에 새로 바뀐 게임 UI 추가
 
 **<특이사항>**<br>
 본 프로젝트인 URGS에다가 실수로 commit한 기록을 남겼습니다. 다시 새로이 repository에 반영하였습니다.  
