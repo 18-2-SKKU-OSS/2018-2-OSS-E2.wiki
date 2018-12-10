@@ -83,6 +83,7 @@ repository 이동으로 인해 issue가 지워져서 다시 작성하여 기록�
         - contents 목차 수정
         - 사진 배치 형식 및 사이즈 변경
         - 코드 및 UI 수정으로 인한 version update를 나타냄. (이미지 수정 및 보완 설명)
+        - 앞으로 해야하는 내용에 대한 부분 추가
     - **level modified by moving trashes** by. `김현주`
     - **_UI change_** by. `서유영`
     - **add annotation for CleanableDish.cs** by. `류성희`
