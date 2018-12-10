@@ -26,7 +26,7 @@ This is a unity game to clean the room.
 #### For more information
 &nbsp;&nbsp;&nbsp;[README.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E2/blob/master/README.md)
 
-&nbsp;&nbsp;&nbsp;https://18-2-skku-oss.github.io/2018-2-OSS-E2/
+&nbsp;&nbsp;&nbsp;[Github Page](https://18-2-skku-oss.github.io/2018-2-OSS-E2/)
 
 # Group Activity
 ## 개인별 역할
