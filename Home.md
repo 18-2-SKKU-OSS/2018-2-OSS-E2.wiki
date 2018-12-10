@@ -76,4 +76,4 @@ This is a unity game to clean the room.
 
 # 작성자
 - group members 작성 by. `김현주`
-- 나머지 전부(project info, group activity 등) 작성 by. `장윤서`
+- 나머지 전부(wiki home, wiki history, wiki role 등) 작성 by. `장윤서`
