@@ -88,12 +88,13 @@ repository 이동으로 인해 issue가 지워져서 다시 작성하여 기록�
     - **_UI change_** by. `서유영`
     - **add annotation for CleanableDish.cs** by. `류성희`
     - **add annotation for MissionManager.cs** by. `류성희`
+        - 다양한 스테이지와 미션의 확장성을 위해 생성
     - **add annotation for StageManager.cs** by. `류성희`
+        - 스테이지 1만 실행 가능하게 되어 있는 StageManager 수정
     - **Catch a bug** by. `류성희`
-        - 휴지통 비우기 관련 버그 해결
+        - TrashManager의 skill에 존재했던 버그 수정
     - **Make scalability for CleanDishManager's skill** by. `류성희`
     - **Make CleanDishProtoManager scalable** by. `류성희`
-    - ...
 
 **<특이사항>**<br>
 본 프로젝트인 URGS에다가 실수로 commit한 기록을 남겼습니다. 다시 새로이 repository에 반영하였습니다.  
