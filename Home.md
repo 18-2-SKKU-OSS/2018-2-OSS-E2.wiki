@@ -31,16 +31,20 @@ This is a unity game to clean the room.
 # Group Activity
 ## 개인별 역할
 
-&nbsp;김현주: 게임 내 UI/UX 수정, 기술 추가, GitHub Page 개선, Stage의 Asset등을 현실감있게 수정
+&nbsp;**김현주**
+- 게임 내 UI/UX 수정, 기술 추가, GitHub Page 개선, Stage의 Asset등을 현실감있게 수정
 
-&nbsp;유태우: 코드 리팩토링 밑 버그 수정, Stage의 Asset등을 현실감있게 수정
+&nbsp;**유태우**
+- 코드 리팩토링 밑 버그 수정, Stage의 Asset등을 현실감있게 수정
 
-&nbsp;류성희: 게임 내부 코드의 최적화, GitHub Page 개선
+&nbsp;**류성희**
+- 게임 내부 코드의 최적화, GitHub Page 개선
 
-&nbsp;서유영: 캐릭터 일러스트 및 UI/UX 수정
+&nbsp;**서유영**
+- 캐릭터 일러스트 및 UI/UX 수정
 
-&nbsp;장윤서: 게임 메뉴얼 작성 및 CBT(클로즈베타테스트) 활동을 통해 버그 발견 및 게임 내 개선사항 제시. GitHub Wiki 내용 보완
-
+&nbsp;**장윤서**
+- 게임 메뉴얼 작성 및 CBT(클로즈베타테스트) 활동을 통해 버그 발견 및 게임 내 개선사항 제시. GitHub Wiki 내용 보완
 
 ## MileStone
 1. understanding the Project
