@@ -15,7 +15,7 @@
 
 &nbsp;유태우 mzyt3569 2017312631 woo990307@naver.com
 
-# Project INFO
+# Project INFO - URGS
 
 This is a unity game to clean the room.  
 <div>
