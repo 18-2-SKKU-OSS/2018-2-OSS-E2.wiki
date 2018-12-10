@@ -51,6 +51,8 @@ This is a unity game to clean the room.
 5. room modification
 6. create wiki and readme
 
+**프로젝트 진행 과정에 대한 more information**: [Wiki History](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E2/wiki/History)
+
 ## 정리하자면
 ### 완료된 부분
 1.
