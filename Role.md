@@ -18,3 +18,5 @@
  2. Wiki 내용 작성: Wiki Home, History, Role 페이지 내용 작성.
  3. CBT(클로즈베타테스팅) 활동: vr 게임을 직접 해보면서 버그를 발견하고 또 게임 내의 개선했으면 하는 내용에 대한 의견을 제시.(issue에 두 차례 beta testing result를 작성)
 ### 유태우
+
+작성자:  `장윤서`
