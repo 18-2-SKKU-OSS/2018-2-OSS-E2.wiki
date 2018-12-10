@@ -32,7 +32,7 @@ This is a unity game to clean the room.
 ## 개인별 역할
 
 &nbsp;**김현주**
-- 게임 내 UI/UX 수정, 기술 추가, GitHub Page 개선, Stage의 Asset등을 현실감있게 수정
+게임 내 UI/UX 수정, 기술 추가, GitHub Page 개선, Stage의 Asset등을 현실감있게 수정
 
 &nbsp;**유태우**
 - 코드 리팩토링 밑 버그 수정, Stage의 Asset등을 현실감있게 수정
@@ -59,9 +59,7 @@ This is a unity game to clean the room.
 
 ## 정리하자면
 ### 완료된 부분
-1.
-2.
-3.
+
 
 ### 진행중인 부분
 1.
@@ -69,8 +67,8 @@ This is a unity game to clean the room.
 3.
 
 ### 앞으로 진행해야하는 부분
-1.
-2.
+1. 스테이지 1 내부에서 오브젝트와 인터렉트할 때 사운드 조정 가능하게 하기
+2. 가능하다면 스테이지 2 역시 만들어 연결시키기
 3.
 
 
