@@ -63,7 +63,7 @@ repository 이동으로 인해 issue가 지워져서 다시 작성하여 기록�
         - 어떤 기능??
     - **add .gitignore** by.`김현주`
         - 유니티 내부에 너무 metadata가 많아서 이를 위해 .gitignore 파일을 커밋
-    - **__Create index.html__** by. `류성희`
+    - **_Create index.html_** by. `류성희`
         - team page 제작을 위한 html로 issue의 request에 의해 생성됨.
     - **_Modify sofa area at the living room_** by.`김현주`
         - Change the position of the sofa
@@ -77,7 +77,7 @@ repository 이동으로 인해 issue가 지워져서 다시 작성하여 기록�
         - History page를 새로 만들어서 프로젝트 진행과정에 대한 자세한 내용을 옮겨적고 Wiki Home에 링크를 걸어둠
         - Wiki Home에 새로 바뀐 게임 UI 추가
     - **_update Github page_** by. `김현주`
-    - **README.md 수정** by. `장윤서`
+    - **_README.md 수정_** by. `장윤서`
         - 깨진 형식 및 오류, 오타 수정
         - 프로젝트 소개 부분 보완
         - contents 목차 수정
@@ -86,16 +86,32 @@ repository 이동으로 인해 issue가 지워져서 다시 작성하여 기록�
         - 앞으로 해야하는 내용에 대한 부분 추가
     - **level modified by moving trashes** by. `김현주`
     - **_UI change_** by. `서유영`
+        - start, selection, skill UI changed
+        - Player, back button in Select UI changed
+        - skill UI changed(2방향에서 3방향 UI로 수정. 왼쪽은 로고 고정, 가운데는 메뉴, 오른쪽은 세부 정보가 나올 수 있도록 수정), skill Info UI에서 buy_button 디자인과 스킬 아이콘 수정
+        - stage, StageInfo UI changed, 로고를 왼쪽, 메뉴를 중앙에 띄울 수 있도록 수정
+        - start menu 버튼 모양 수정
+        - 음악 선택 버튼 모양, 설정 메뉴 내의 영역 구분을 위한 select_music, volume 추가
+        - 전체적인 UI 위치 수정
+        - StageInfo에서 back button을 누르면 select 화면으로 이동하도록 수정, StageInfo의 폰트 수정
+        - 로고 수정
     - **add annotation for CleanableDish.cs** by. `류성희`
-    - **add annotation for MissionManager.cs** by. `류성희`
+    - **_add annotation for MissionManager.cs_** by. `류성희`
         - 다양한 스테이지와 미션의 확장성을 위해 생성
-    - **add annotation for StageManager.cs** by. `류성희`
+    - **_add annotation for StageManager.cs_** by. `류성희`
         - 스테이지 1만 실행 가능하게 되어 있는 StageManager 수정
-    - **Catch a bug** by. `류성희`
+    - **_Catch a bug_** by. `류성희`
         - TrashManager의 skill에 존재했던 버그 수정
     - **Make scalability for CleanDishManager's skill** by. `류성희`
     - **Make CleanDishProtoManager scalable** by. `류성희`
-
+    - **_광원 관련 commit 작업_** by. 유태우
+        - 광원 조정 기능 구현
+        - Update SwitchLight.cs
+            - 광원 조정 스위치 역할 구현
+        - 광원과 광원 조정 스위치 관리 유지 보수를 위한 시스템 구현
+        - 광원 시스템 모듈화 및 배포
+        - Add 'Light System Sample Scene PKG'
+            - Light system을 구현한 샘플
 **<특이사항>**<br>
 본 프로젝트인 URGS에다가 실수로 commit한 기록을 남겼습니다. 다시 새로이 repository에 반영하였습니다.  
 
