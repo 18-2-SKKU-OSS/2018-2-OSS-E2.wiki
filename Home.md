@@ -75,6 +75,8 @@ This is a unity game to clean the room.
 11. 게임 내의 UI 수정(button의 디자인, 로고 위치와 디자인, 전체적인 위치) 수정
 12. Wiki 작성(프로젝트에 대한 간략한 소개, 프로젝트 진행 경과, 각자 맡은 역할에 대한 page 생성 및 작성)
 13. **본 프로젝트에 _Pull Request_ 보냄 및 본 프로젝트에 _merged_ 됨**&nbsp;&nbsp;[Pull-Request Link](https://github.com/SKKU-VRAR/URGS/pull/1)
+&nbsp;&nbsp;<img src="https://user-images.githubusercontent.com/43779571/49780505-297cf200-fd52-11e8-851f-19a566f9d641.png" width="740" height="380">
+
 # 작성자
 - group members 작성 by. `김현주`
 - 나머지 전부(wiki home, wiki history, wiki role 등) 작성 by. `장윤서`
