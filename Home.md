@@ -62,17 +62,19 @@ This is a unity game to clean the room.
 ## 정리하자면
 ### 완료된 부분
 1. 깃허브 페이지 작성&nbsp;&nbsp;&nbsp;[Github Page](https://18-2-skku-oss.github.io/2018-2-OSS-E2/)
-2. Stage 1 내의 가구, 벽, 바닥의 texture 변경
+2. CBT 활동 진행(Beta testing result 보고서 작성(버그와 개선했으면 하는 부분에 대해 작성))
+3. Stage 1 내의 가구, 벽, 바닥의 texture 변경
     - 변경된 사진은 [README.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E2/blob/master/README.md)에서 확인 가능
-3. Stage 1 레벨 조정(타임 증가, 과자봉지를 더 분산시켜놓음)
-4. README.md 작성(프로젝트 소개와 게임 메뉴얼 작성)
-5. 버그 수정
-6. 다른 스테이지를 실행할 수 있도록 StageManager 수정
-7. 스킬 확장성을 위한 코드 수정
-8. 광원 시스템 적용을 위한 광원 조정 기능 및 스위치 역할 구현(이를 쉽게 유지보수할 수 있는 광원 시스템 구현)
-9. 게임 내의 UI 수정(button의 디자인, 로고 위치와 디자인, 전체적인 위치) 수정
-10. Wiki 작성(프로젝트에 대한 간략한 소개, 프로젝트 진행 경과, 각자 맡은 역할에 대한 page 생성 및 작성)
-11. **본 프로젝트에 _Pull Request_ 보냄 및 본 프로젝트에 _merged_ 됨**&nbsp;&nbsp;[Pull-Request Link](https://github.com/SKKU-VRAR/URGS/pull/1)
+4. Stage 1 내의 오브젝트 추가
+5. Stage 1 레벨 조정(타임 증가, 과자봉지를 더 분산시켜놓음)
+6. README.md 작성(프로젝트 소개와 게임 메뉴얼 작성)
+7. 버그 수정
+8. 다른 스테이지를 실행할 수 있도록 StageManager 수정
+9. 스킬 확장성을 위한 코드 수정
+10. 광원 시스템 적용을 위한 광원 조정 기능 및 스위치 역할 구현(이를 쉽게 유지보수할 수 있는 광원 시스템 구현)
+11. 게임 내의 UI 수정(button의 디자인, 로고 위치와 디자인, 전체적인 위치) 수정
+12. Wiki 작성(프로젝트에 대한 간략한 소개, 프로젝트 진행 경과, 각자 맡은 역할에 대한 page 생성 및 작성)
+13. **본 프로젝트에 _Pull Request_ 보냄 및 본 프로젝트에 _merged_ 됨**&nbsp;&nbsp;[Pull-Request Link](https://github.com/SKKU-VRAR/URGS/pull/1)
 # 작성자
 - group members 작성 by. `김현주`
 - 나머지 전부(wiki home, wiki history, wiki role 등) 작성 by. `장윤서`
