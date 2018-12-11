@@ -72,7 +72,7 @@ This is a unity game to clean the room.
 8. 광원 시스템 적용을 위한 광원 조정 기능 및 스위치 역할 구현(이를 쉽게 유지보수할 수 있는 광원 시스템 구현)
 9. 게임 내의 UI 수정(button의 디자인, 로고 위치와 디자인, 전체적인 위치) 수정
 10. Wiki 작성(프로젝트에 대한 간략한 소개, 프로젝트 진행 경과, 각자 맡은 역할에 대한 page 생성 및 작성)
-
+11. **본 프로젝트에 _Pull Request_ 보냄**&nbsp;&nbsp;[Pull-Request Link](https://github.com/SKKU-VRAR/URGS/pull/1)
 # 작성자
 - group members 작성 by. `김현주`
 - 나머지 전부(wiki home, wiki history, wiki role 등) 작성 by. `장윤서`
